@@ -1,7 +1,7 @@
 export default function Oferta() {
   return (
     <div className="bg-gray-950 text-gray-200 min-h-screen flex flex-col items-center pt-24 px-6">
-      {/* Page title */}
+      {/*
       <h1
         className="text-5xl font-bold text-orange-600 mb-10 font-ubuntuMono tracking-widest text-center"
         style={{ textShadow: "2px 2px 6px rgba(0,0,0,0.9)" }}
@@ -9,7 +9,6 @@ export default function Oferta() {
         OFERTA SPRZEDAŻY
       </h1>
 
-      {/* Oferta 1 */}
       <div className="bg-gray-900 p-8 rounded-2xl shadow-lg max-w-3xl w-full mb-12">
         <h2 className="text-2xl font-semibold text-orange-400 font-ubuntuMono mb-4">
           Budynek mieszkalny – stan deweloperski
@@ -30,7 +29,6 @@ export default function Oferta() {
           <strong>Cena:</strong> 7800 zł / m²
         </p>
 
-        {/* Zalaczniki */}
         <div className="mb-8">
           <h3 className="text-xl font-semibold text-orange-500 mb-2 font-ubuntuMono">
             Załączniki
@@ -63,7 +61,7 @@ export default function Oferta() {
             </a>
           </p>
         </div>
-      </div>
+      </div>*/}
     </div>
   );
 }
